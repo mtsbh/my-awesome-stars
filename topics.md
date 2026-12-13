@@ -1345,6 +1345,7 @@
 
 ## others 
 
+- [luckynumb3rs/stremio-perfect-setup](https://github.com/luckynumb3rs/stremio-perfect-setup) - 🍿 Streaming Perfect Setup
 - [andradeatdev/auto-continue-shortlinks](https://github.com/andradeatdev/auto-continue-shortlinks) - Just a simple script to help automate shortlinks on supported hosts whenever possible.
 - [sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy) - Free, open-source AI assistant for live interviews, meetings and calls. Real-time answers from your screen and audio, hidden from screen sharing. macOS and Windows.
 - [bertigert/DeezMod](https://github.com/bertigert/DeezMod) - Inject custom scripts/plugins into the Deezer Desktop Application
