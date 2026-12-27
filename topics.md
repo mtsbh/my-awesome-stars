@@ -590,7 +590,7 @@
 ## csharp 
 
 - [Angel2mp3/AudioAuditor](https://github.com/Angel2mp3/AudioAuditor) - A powerful, open-source toolkit for audio analysis and playback. Verify lossless quality, detect AI-generated tracks, and explore your library with a built-in hi-res player and advanced EQ.
-- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Modern media player for Windows, based on mpv. Built with WinUI and for the Windows App SDK.
 - [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) - Reduce the space taken up by games and programs on disk by using native Windows APIs
 - [zemoto/WhatAmIHearing](https://github.com/zemoto/WhatAmIHearing) - An open-source Shazam client for identifying music on your PC. For when your phone's microphone just doesn't cut it.
 - [huynhsontung/Screenbox](https://github.com/huynhsontung/Screenbox) - LibVLC-based media player for the Universal Windows Platform
@@ -821,7 +821,6 @@
 
 ## git 
 
-- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
 - [Alt-er/obsidian-sync-share](https://github.com/Alt-er/obsidian-sync-share) - Sync and share (publish) your notes in your own private service.
 - [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) - The most customisable and low-latency cross platform/shell prompt renderer
 
@@ -1755,6 +1754,7 @@
 - [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) - A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资
 - [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) - There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Modern media player for Windows, based on mpv. Built with WinUI and for the Windows App SDK.
 - [qarmin/szyszka](https://github.com/qarmin/szyszka) - Szyszka is fast and powerful file renamer
 - [lencx/ChatGPT](https://github.com/lencx/ChatGPT) - ❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
@@ -1979,7 +1979,7 @@
 
 ## ui-design 
 
-- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Modern media player for Windows, based on mpv. Built with WinUI and for the Windows App SDK.
 - [TomSchimansky/CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) - A modern and customizable python UI-library based on Tkinter
 
 ## userscript 
@@ -2096,7 +2096,7 @@
 - [ramdany7/RightClick-Folder-Icon-Tools](https://github.com/ramdany7/RightClick-Folder-Icon-Tools) - Adds “Folder Icon Tools” to the Windows Explorer context menu. Automatically edits images, generates, converts, and applies images as folder icons.
 - [auctors/free-lunch](https://github.com/auctors/free-lunch) - A curated list of free Windows software, online services and resources. Feel free to contribute!
 - [ramensoftware/windows-11-taskbar-styling-guide](https://github.com/ramensoftware/windows-11-taskbar-styling-guide) - A collection of commonly requested taskbar styling customizations for Windows 11
-- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) - Modern media player for Windows, based on mpv. Built with WinUI and for the Windows App SDK.
 - [TomSchimansky/CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) - A modern and customizable python UI-library based on Tkinter
 - [TheJoeFin/Text-Grab](https://github.com/TheJoeFin/Text-Grab) - Use OCR in Windows quickly and easily with Text Grab. With optional background process and notifications.
 - [SanGraphic/QuickBoost](https://github.com/SanGraphic/QuickBoost) - Automated Windows 10 / 11 Tweaking Utility
