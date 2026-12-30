@@ -1899,7 +1899,7 @@
 - [nktknshn/tgmount-ng](https://github.com/nktknshn/tgmount-ng) - 
 - [nktknshn/tgmount](https://github.com/nktknshn/tgmount) - Mount Telegram dialogs and channels as a Virtual File System.
 - [viperadnan-git/telegram-message-forwarder-bot](https://github.com/viperadnan-git/telegram-message-forwarder-bot) - A telegram bot to forward messages automatically when they arrived.
-- [m4mallu/clonebot](https://github.com/m4mallu/clonebot) - A Telegram robot can clone medias from any chat to your own chat.
+- [m4mallu/clonebot](https://github.com/m4mallu/clonebot) - A Telegram robot can clone messages from any chat to your own chat.
 - [kotatogram/kotatogram-desktop](https://github.com/kotatogram/kotatogram-desktop) - Experimental Telegram Desktop fork.
 - [LonamiWebs/Telethon](https://github.com/LonamiWebs/Telethon) - Pure Python 3 MTProto API Telegram client library, for bots too!
 - [Dineshkarthik/telegram_media_downloader](https://github.com/Dineshkarthik/telegram_media_downloader) - Download media files from a telegram conversation/chat/channel up to 2GiB per file
